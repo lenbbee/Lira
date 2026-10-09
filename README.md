@@ -1,19 +1,19 @@
-# 🌌 LIRA — Exoplanet Radar System
+# LIRA — Exoplanet Radar System
 
 Radar táctico interactivo para visualizar exoplanetas habitables en tiempo real, con datos oficiales del **NASA Exoplanet Archive**.
 
-## 🚀 Características
+## Características
 
-- 📡 **API de NASA** con caché offline en JSON.
-- 🧮 **Conversión polar → cartesiana** en tiempo real con zoom dinámico.
-- 📊 **Clustering climático** por temperatura y densidad: 🟢 Oasis Templados · 🔵 Mundos Glaciales · 🟠 Invernaderos Cálidos.
-- 🖥️ **Interfaz cyberpunk** en CustomTkinter con selección por clic (distancia euclidiana).
+-  **API de NASA** con caché offline en JSON.
+-  **Conversión polar → cartesiana** en tiempo real con zoom dinámico.
+-  **Clustering climático** por temperatura y densidad: 🟢 Oasis Templados · 🔵 Mundos Glaciales · 🟠 Invernaderos Cálidos.
+-  **Interfaz cyberpunk** en CustomTkinter con selección por clic (distancia euclidiana).
 
-## 🛠️ Tecnologías
+##  Tecnologías
 
 Python 3.12 · CustomTkinter · Requests · Pytest
 
-## 📦 Instalación y uso
+##  Instalación y uso
 
 ```bash
 git clone https://github.com/lenbbee/lira.git
@@ -24,7 +24,7 @@ python main.py
 
 La primera ejecución descarga los datos desde la NASA y los guarda en `data/exoplanets_cache.json`; las siguientes ejecuciones funcionan offline.
 
-## 📁 Estructura
+##  Estructura
 
 ```text
 lira/
@@ -45,7 +45,7 @@ lira/
 └── .gitignore
 ```
 
-## 🧪 Tests
+##  Tests
 
 ```bash
 pytest
