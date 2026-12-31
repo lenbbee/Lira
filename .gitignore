@@ -3,3 +3,4 @@ __pycache__/
 data/exoplanets_cache.json
 .vscode/
 .DS_Store
+.venv/
