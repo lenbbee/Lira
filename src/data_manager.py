@@ -39,10 +39,14 @@ def obtener_exoplanetas() -> list:
                 return datos 
         else:
             datos = descargar_datos_nasa() 
+        if datos:
             os.makedirs("data", exist_ok=True)
-            with open (CACHE_FILE, "w") as f: 
+            with open(CACHE_FILE, "w") as f:
                 json.dump(datos, f, indent=4)
-            return datos
+        return datos
+    except Exception as e:
+        print(f"Error al obtener los datos: {e}")
+        return []
     except Exception as e: #para cerrar el try
         print(f"Error al obtener los datos: {e}")
         return []
