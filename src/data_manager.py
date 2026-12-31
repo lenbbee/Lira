@@ -47,9 +47,6 @@ def obtener_exoplanetas() -> list:
     except Exception as e:
         print(f"Error al obtener los datos: {e}")
         return []
-    except Exception as e: #para cerrar el try
-        print(f"Error al obtener los datos: {e}")
-        return []
 
 def filtrar_habitables(exoplanetas: list) -> list:
 
